@@ -26,5 +26,40 @@
     "slug": "al-tadabbur-fil-quran-al-azhar-reviewed-2026",
     "date": "2026-08-01",
     "pdfUrl": "/books/Al-Tadabbur-fil-Quran-Al-Azhar-Reviewed-2026.pdf"
+  },
+  {
+    "id": 5,
+    "title": "بأسمائه نهتدي: رحلة إلى غاية الخلق وسر الحياة — سلسلة بصائر",
+    "slug": "bi-asmaihi-nahtadi-basair",
+    "date": "2026-12-04",
+    "pdfUrl": "/books/Bi-Asmaihi-Nahtadi-Basair-Print-Edition.pdf"
+  },
+  {
+    "id": 6,
+    "title": "تدبر القرآن في ضوء المفاهيم القرآنية — سلسلة بصائر",
+    "slug": "tadabbur-al-quran-basair",
+    "date": "2026-12-04",
+    "pdfUrl": "/books/Tadabbur-al-Quran-Basair-Print-Edition.pdf"
+  },
+  {
+    "id": 7,
+    "title": "لا تربِّ أبناءك لزمانك — سلسلة بصائر",
+    "slug": "la-turabbi-abnaak-li-zamanik-basair",
+    "date": "2026-12-04",
+    "pdfUrl": "/books/La-Turabbi-Abnaak-li-Zamanik-Basair.pdf"
+  },
+  {
+    "id": 8,
+    "title": "معادلة النصر في القرآن: الرسالة والقسط والقوة — سلسلة بصائر",
+    "slug": "muadalat-al-nasr-fil-quran-basair",
+    "date": "2026-12-04",
+    "pdfUrl": "/books/Muadalat-al-Nasr-fil-Quran-Basair.pdf"
+  },
+  {
+    "id": 9,
+    "title": "مفاتيح فهم القرآن الكريم: رحلة إلى فهم مصدره، وحفظه، ولغته، ومنهج تدبره — سلسلة بصائر",
+    "slug": "mafatih-fahm-al-quran-basair",
+    "date": "2026-12-04",
+    "pdfUrl": "/books/Mafatih-Fahm-al-Quran-Basair.pdf"
   }
 ]
