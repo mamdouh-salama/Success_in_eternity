@@ -1,65 +1,86 @@
 [
   {
     "id": 1,
-    "title": "Tadabbur of the Qur'an through the Lens of Key Terms — Scholarly Reviewed by Al-Azhar University (August 2026)",
-    "slug": "tadabbur-quran-al-azhar-reviewed-2026",
-    "date": "2026-08-01",
-    "pdfUrl": "/books/Tadabbur-of-the-Quran-Al-Azhar-Reviewed-August-2026.pdf"
+    "title": "مشروع منار | سلسلة بصائر القرآن — مفاتيح البصائر: رحلة من معرفة الله إلى بناء الإنسان وهداية الحضارة",
+    "slug": "manar-basair-al-quran-series-overview",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/Manar-Basair-al-Quran-Series-Overview.pdf"
   },
   {
     "id": 2,
-    "title": "Guided by Divine Purpose — Scholarly Reviewed by Al-Azhar University (August 2026)",
-    "slug": "guided-by-divine-purpose-al-azhar-reviewed-2026",
-    "date": "2026-08-01",
-    "pdfUrl": "/books/Guided-by-Divine-Purpose-Al-Azhar-Reviewed-August-2026.pdf"
+    "title": "Keys to the Insights: A Journey from Knowing Allah to Building the Human Being and Guiding Civilization",
+    "slug": "keys-to-the-insights",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/Keys-to-the-Insights.pdf"
   },
   {
     "id": 3,
-    "title": "بأسمائه نَهتدي — مراجعة علماء الأزهر (2026)",
-    "slug": "bi-asmaihi-nahtadi-al-azhar-reviewed-2026",
-    "date": "2026-08-01",
-    "pdfUrl": "/books/Bi-Asmaihi-Nahtadi-Al-Azhar-Reviewed.pdf"
+    "title": "Keys to Understanding the Qur'an: A Journey to Understanding Its Divine Origin, Preservation, Language, and Method of Reflection",
+    "slug": "keys-to-understanding-the-quran",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/Keys-to-Understanding-the-Quran.pdf"
   },
   {
     "id": 4,
-    "title": "التدبّر في القرآن — مراجعة علماء الأزهر (2026)",
-    "slug": "al-tadabbur-fil-quran-al-azhar-reviewed-2026",
-    "date": "2026-08-01",
-    "pdfUrl": "/books/Al-Tadabbur-fil-Quran-Al-Azhar-Reviewed-2026.pdf"
+    "title": "Tadabbur of the Qur'an through the Lens of Key Terms",
+    "slug": "tadabbur-of-the-quran",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/Tadabbur-of-the-Quran.pdf"
   },
   {
     "id": 5,
-    "title": "بأسمائه نهتدي: رحلة إلى غاية الخلق وسر الحياة — سلسلة بصائر",
-    "slug": "bi-asmaihi-nahtadi-basair",
-    "date": "2026-12-04",
-    "pdfUrl": "/books/Bi-Asmaihi-Nahtadi-Basair-Print-Edition.pdf"
+    "title": "Guided by Divine Purpose: Your Life in Light of Eternity",
+    "slug": "guided-by-divine-purpose",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/Guided-by-Divine-Purpose.pdf"
   },
   {
     "id": 6,
-    "title": "تدبر القرآن في ضوء المفاهيم القرآنية — سلسلة بصائر",
-    "slug": "tadabbur-al-quran-basair",
-    "date": "2026-12-04",
-    "pdfUrl": "/books/Tadabbur-al-Quran-Basair-Print-Edition.pdf"
+    "title": "Divine Communications to the Believers",
+    "slug": "divine-communications-to-the-believers",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/Divine-Communications-to-the-Believers.pdf"
   },
   {
     "id": 7,
-    "title": "لا تربِّ أبناءك لزمانك — سلسلة بصائر",
-    "slug": "la-turabbi-abnaak-li-zamanik-basair",
-    "date": "2026-12-04",
-    "pdfUrl": "/books/La-Turabbi-Abnaak-li-Zamanik-Basair.pdf"
+    "title": "The Victory Equation in the Qur'an: Message, Justice, and Power",
+    "slug": "the-victory-equation-in-the-quran",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/The-Victory-Equation-in-the-Quran.pdf"
   },
   {
     "id": 8,
-    "title": "معادلة النصر في القرآن: الرسالة والقسط والقوة — سلسلة بصائر",
-    "slug": "muadalat-al-nasr-fil-quran-basair",
-    "date": "2026-12-04",
-    "pdfUrl": "/books/Muadalat-al-Nasr-fil-Quran-Basair.pdf"
+    "title": "The Qur'an: A Blueprint for Civilization and Salvation",
+    "slug": "the-quran-a-blueprint-for-civilization",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/The-Quran-A-Blueprint-for-Civilization.pdf"
   },
   {
     "id": 9,
-    "title": "مفاتيح فهم القرآن الكريم: رحلة إلى فهم مصدره، وحفظه، ولغته، ومنهج تدبره — سلسلة بصائر",
-    "slug": "mafatih-fahm-al-quran-basair",
-    "date": "2026-12-04",
-    "pdfUrl": "/books/Mafatih-Fahm-al-Quran-Basair.pdf"
+    "title": "Minds Alive: Crafting Living Minds Through the Qur'an",
+    "slug": "minds-alive",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/Minds-Alive.pdf"
+  },
+  {
+    "id": 10,
+    "title": "Do Not Raise Your Children for Your Own Time",
+    "slug": "do-not-raise-your-children-for-your-own-time",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/Do-Not-Raise-Your-Children-for-Your-Own-Time.pdf"
+  },
+  {
+    "id": 11,
+    "title": "Jewels of the Qur'an: Gems of Guidance from the Thirty Juz' — Volume I (Juz' 1–15)",
+    "slug": "jewels-of-the-quran-volume-1",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/Jewels-of-the-Quran-Volume-1.pdf"
+  },
+  {
+    "id": 12,
+    "title": "Jewels of the Qur'an: Gems of Guidance from the Thirty Juz' — Volume II (Juz' 16–30)",
+    "slug": "jewels-of-the-quran-volume-2",
+    "date": "2026-12-08",
+    "pdfUrl": "/al-azhar-reviewed/Jewels-of-the-Quran-Volume-2.pdf"
   }
 ]
