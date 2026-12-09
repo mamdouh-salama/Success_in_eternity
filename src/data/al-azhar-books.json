@@ -82,5 +82,82 @@
     "slug": "jewels-of-the-quran-volume-2",
     "date": "2026-12-08",
     "pdfUrl": "/al-azhar-reviewed/Jewels-of-the-Quran-Volume-2.pdf"
+  },
+  {
+    "id": 13,
+    "title": "مفاتيح البصائر: رحلة من معرفة الله إلى بناء الإنسان وهداية الحضارة",
+    "slug": "mafatih-al-basair-arabic",
+    "date": "2026-12-09",
+    "pdfUrl": "/al-azhar-reviewed/Mafatih-al-Basair-Arabic.pdf"
+  },
+  {
+    "id": 14,
+    "title": "مفاتيح فهم القرآن الكريم: رحلة إلى معرفة مصدره، وحفظه، ولغته، ومنهج تدبره",
+    "slug": "mafatih-fahm-al-quran-arabic",
+    "date": "2026-12-09",
+    "pdfUrl": "/al-azhar-reviewed/Mafatih-Fahm-al-Quran-Arabic.pdf"
+  },
+  {
+    "id": 15,
+    "title": "تدبُّر القرآن في ضوء المفاهيم القرآنية",
+    "slug": "tadabbur-al-quran-arabic",
+    "date": "2026-12-09",
+    "pdfUrl": "/al-azhar-reviewed/Tadabbur-al-Quran-Arabic.pdf"
+  },
+  {
+    "id": 16,
+    "title": "بأسمائه نهتدي: رحلة إلى غاية الخلق وسر الحياة",
+    "slug": "bi-asmaihi-nahtadi-arabic",
+    "date": "2026-12-09",
+    "pdfUrl": "/al-azhar-reviewed/Bi-Asmaihi-Nahtadi-Arabic.pdf"
+  },
+  {
+    "id": 17,
+    "title": "نداءات الرحمن للذين آمنوا",
+    "slug": "nidaat-al-rahman-arabic",
+    "date": "2026-12-09",
+    "pdfUrl": "/al-azhar-reviewed/Nidaat-al-Rahman-Arabic.pdf"
+  },
+  {
+    "id": 18,
+    "title": "معادلة النصر في القرآن: الرسالة والقسط والقوة",
+    "slug": "muadalat-al-nasr-arabic",
+    "date": "2026-12-09",
+    "pdfUrl": "/al-azhar-reviewed/Muadalat-al-Nasr-Arabic.pdf"
+  },
+  {
+    "id": 19,
+    "title": "القرآن الكريم: منهاج الحضارة وسبيل النجاة",
+    "slug": "al-quran-minhaj-al-hadara-arabic",
+    "date": "2026-12-09",
+    "pdfUrl": "/al-azhar-reviewed/Al-Quran-Minhaj-al-Hadara-Arabic.pdf"
+  },
+  {
+    "id": 20,
+    "title": "عقول حية",
+    "slug": "uqul-hayya-arabic",
+    "date": "2026-12-09",
+    "pdfUrl": "/al-azhar-reviewed/Uqul-Hayya-Arabic.pdf"
+  },
+  {
+    "id": 21,
+    "title": "لا تربِّ أبناءك لزمانك",
+    "slug": "la-turabbi-abnaak-arabic",
+    "date": "2026-12-09",
+    "pdfUrl": "/al-azhar-reviewed/La-Turabbi-Abnaak-Arabic.pdf"
+  },
+  {
+    "id": 22,
+    "title": "جواهر القرآن: درر الهداية — المجلد الأول",
+    "slug": "jawahir-al-quran-volume-1-arabic",
+    "date": "2026-12-09",
+    "pdfUrl": "/al-azhar-reviewed/Jawahir-al-Quran-Volume-1-Arabic.pdf"
+  },
+  {
+    "id": 23,
+    "title": "جواهر القرآن: درر الهداية — المجلد الثاني",
+    "slug": "jawahir-al-quran-volume-2-arabic",
+    "date": "2026-12-09",
+    "pdfUrl": "/al-azhar-reviewed/Jawahir-al-Quran-Volume-2-Arabic.pdf"
   }
 ]
